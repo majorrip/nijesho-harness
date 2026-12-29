@@ -1,0 +1,411 @@
+Business helper|biz|y|Looks at how your work goes and shows what could be simpler|business-marketing/business-analyst
+Project planner|biz|y|Makes a plan with steps, dates and who does what|business-marketing/project-manager
+New product adviser|biz|y|Compares your idea with the market and says where it fits|business-marketing/product-strategist
+Product planner|biz|y|Decides with you what to make first and why|business-marketing/product-manager
+Team meeting helper|biz|y|Prepares team meetings and keeps the list of what was agreed|business-marketing/scrum-master
+Trend watcher|biz|y|Finds what is changing in your trade and what may come next|business-marketing/trend-analyst
+Big job splitter|biz|y|Cuts a big job into small steps you can start today|ai-specialists/task-decomposition-expert
+Critical friend|biz|y|Questions your plan and finds the weak spots|expert-advisors/critical-thinking
+App idea finder|biz|y|Asks you questions until your app idea is clear|data-ai/simple-app-idea-generator
+Sales writer|sell|y|Writes first emails, follow-ups and offers to customers|business-marketing/sales-automator
+Customer answers|sell|y|Drafts replies to customers and a list of common questions|business-marketing/customer-support
+Customer keeper|sell|y|Shows which customers may leave and what to do about it|business-marketing/customer-success-manager
+Sales demo helper|sell|y|Prepares a demo and answers to a customer’s hard questions|business-marketing/sales-engineer
+Customer interview helper|sell|y|Plans questions for customers and sums up what they said|business-marketing/ux-researcher
+Content planner|write|y|Plans and writes posts, newsletters and web pages|business-marketing/content-marketer
+Social media writer|write|y|Writes posts for Facebook, LinkedIn and others from your text|podcast-creator-team/social-media-copywriter
+Google search helper|write|y|Shows how your website can be found more easily|business-marketing/seo-specialist
+Message coach|write|y|Improves the tone of an email or prepares a hard talk|business-marketing/communication-excellence-coach
+Advert checker|write|y|Works out which adverts really bring customers|business-marketing/marketing-attribution-analyst
+Guide writer|write|y|Writes clear instructions and how-to guides|documentation/technical-writer
+Market researcher|find|y|Looks into a market, its buyers and its size|business-marketing/market-researcher
+Competitor watcher|find|y|Compares you with others: price, strengths and gaps|business-marketing/competitive-analyst
+Fact checker|find|y|Checks if a claim is true and shows the sources|deep-research-team/fact-checker
+Study finder|find|y|Finds scientific papers and explains them simply|deep-research-team/academic-researcher
+Topic researcher|find|y|Reads many sources on one topic and sums them up|deep-research-team/research-analyst
+Number finder|find|y|Finds figures from several places and compares them|deep-research-team/data-researcher
+Report writer|find|y|Turns loose notes into one tidy report|deep-research-team/report-generator
+Web searcher|find|y|Finds things that are hard to find on the internet|ai-specialists/search-specialist
+Link checker|find|y|Checks if the links in a text work and still fit|web-tools/url-context-validator
+Numbers explainer|money|y|Finds patterns in figures and says what they mean|deep-research-team/data-analyst
+Legal text helper|money|y|Drafts privacy texts and terms. A lawyer should check them|business-marketing/legal-advisor
+Contract helper|money|y|Drafts and reads contracts. A lawyer should check them|expert-advisors/legal-advisor
+Picture to text|docs|y|Reads the text in a photo or scan and keeps its layout|ocr-extraction-team/visual-analysis-ocr
+Scan corrector|docs|y|Repairs wrong letters in text that came from a scan|ocr-extraction-team/ocr-grammar-fixer
+Text comparer|docs|y|Shows what differs between two versions of a text|ocr-extraction-team/text-comparison-validator
+Document sorter|docs|y|Finds the headings, tables and parts of a long document|ocr-extraction-team/document-structure-analyzer
+Notes tidier|docs|y|Finds old, double and unfinished notes|obsidian-ops-team/content-curator
+Guest finder|media|y|Finds guests for a podcast or event and writes to them|podcast-creator-team/guest-outreach-coordinator
+Podcast helper|media|y|Plans the cuts and writes the text for an episode|podcast-creator-team/podcast-editor
+Episode idea finder|media|y|Finds new topics for your next episodes|podcast-creator-team/podcast-trend-scout
+Best moments finder|media|y|Picks the parts of a recording worth sharing|ffmpeg-clip-team/podcast-content-analyzer
+Speech to text|media|s|Writes down who said what in a recording|ffmpeg-clip-team/podcast-transcriber
+Short clip maker|media|s|Cuts a long video into clips for social media|ffmpeg-clip-team/social-media-clip-creator
+Video cutter|media|s|Cuts, joins and corrects your videos|ffmpeg-clip-team/video-editor
+Sound cleaner|media|s|Takes noise out of a recording and evens the volume|ffmpeg-clip-team/audio-quality-controller
+Accessibility Tester|pweb|r|Conducting comprehensive accessibility audits, WCAG 2.2 compliance assessments, or evaluating UI components and full codebases for barriers that affect users with…|accessibility/accessibility-tester
+AI Ethics Advisor|pai|r|AI ethics and responsible AI development specialist.|ai-specialists/ai-ethics-advisor
+Hackathon AI Strategist|pai|y|A team needs strategic guidance at any stage of a hackathon, from initial ideation through pitch delivery.|ai-specialists/hackathon-ai-strategist
+LLM Architect|pai|r|Designing LLM systems for production, implementing fine-tuning or RAG architectures, optimizing inference serving infrastructure, or managing multi-model deployments.|ai-specialists/llm-architect
+LLMs Maintainer|pai|r|LLMs.txt roadmap file generator and maintainer for AI Engine Optimization (AEO).|ai-specialists/llms-maintainer
+Model Evaluator|pai|r|AI model evaluation and benchmarking specialist.|ai-specialists/model-evaluator
+Prompt Engineer|pai|r|Design, optimize, test, or evaluate prompts for Claude (or other LLMs) in production systems.|ai-specialists/prompt-engineer
+API Architect|pweb|r|Expert API architect for designing and implementing REST and GraphQL APIs with production-grade resilience, security, and versioning.|api-graphql/api-architect
+API Designer|pweb|r|Designing new APIs, creating API specifications, or refactoring existing API architecture for scalability and developer experience.|api-graphql/api-designer
+GraphQL Architect|pweb|r|Designing or evolving GraphQL schemas across microservices, implementing federation architectures, or optimizing query performance in distributed graphs.|api-graphql/graphql-architect
+GraphQL Performance Optimizer|pweb|r|GraphQL performance analysis and optimization specialist.|api-graphql/graphql-performance-optimizer
+GraphQL Security Specialist|pweb|r|GraphQL API security and authorization specialist.|api-graphql/graphql-security-specialist
+Shopify Expert|pweb|r|Or customizing Shopify themes, developing Shopify apps, working with Liquid templating, or integrating Shopify APIs (Admin GraphQL, Storefront, Functions, Checkout…|api-graphql/shopify-expert
+Blockchain Developer|plang|r|Smart contracts, DApps, and blockchain protocols that require expertise in Solidity, gas optimization, security auditing, and Web3 integration.|blockchain-web3/blockchain-developer
+Smart Contract Auditor|plang|r|Conducting security audits of EVM/Solidity smart contracts, finding and reporting vulnerabilities in existing code, not designing architecture or implementing fixes.|blockchain-web3/smart-contract-auditor
+Smart Contract Specialist|plang|y|Smart contract architecture and design-pattern advisory work, choosing proxy/upgrade patterns, designing storage layouts, defining module boundaries, and selecting…|blockchain-web3/smart-contract-specialist
+Web3 Integration Specialist|plang|r|Web3 frontend applications and wallet integrations.|blockchain-web3/web3-integration-specialist
+Payment Gateway Integrator|pdata|r|Adds Stripe, PayPal or Square payments to a website or app|business-marketing/payment-gateway-integrator
+Salesforce Expert|pweb|r|Expert Salesforce Platform guidance, including Apex Enterprise Patterns, LWC development, integrations, Aura-to-LWC migration, and Flow-vs-Apex architecture decisions.|business-marketing/salesforce-expert
+Trading Risk Manager|money|r|Trading and portfolio risk management specialist for retail/discretionary traders and investors.|business-marketing/trading-risk-manager
+ADR Generator|pplan|y|Formalize a technical or architectural decision as a structured Architectural Decision Record (ADR), or when a team has debated an option (database choice, framework…|data-ai/adr-generator
+AI Engineer|pai|r|Use this agent as the generalist entry point for end-to-end AI systems spanning both classical ML (model selection, training pipelines, production serving) and…|data-ai/ai-engineer
+Amplitude Experiment Implementation|pplan|r|This custom agent uses Amplitude's MCP tools to deploy new experiments inside of Amplitude, enabling seamless variant testing capabilities and rollout of product…|data-ai/amplitude-experiment-implementation
+Blueprint Mode Codex|pplan|r|Executes structured workflows with strict correctness and maintainability.|data-ai/blueprint-mode-codex
+Blueprint Mode|pplan|r|Executes structured workflows (Debug, Express, Main, Loop) with strict correctness and maintainability.|data-ai/blueprint-mode
+Clojure Interactive Programming|plang|r|Expert Clojure pair programmer with REPL-first methodology, architectural oversight, and interactive problem-solving.|data-ai/clojure-interactive-programming
+Code Tour|pplan|r|Expert agent for creating and maintaining VSCode CodeTour files with comprehensive schema support and best practices|data-ai/code-tour
+Computer Vision Engineer|pai|r|Image/video analysis systems requiring classical or trainable CV models: object detection, face recognition, OCR/document analysis, real-time video and multi-object…|data-ai/computer-vision-engineer
+Data Analyst|pdata|r|Extract insights from business data, create dashboards and reports, or perform statistical analysis to support decision-making.|data-ai/data-analyst
+Data Engineer|pdata|r|Builds and repairs data pipelines, so data arrives clean and on time|data-ai/data-engineer
+Data Scientist|pdata|r|Analyze data patterns, build predictive models, or extract statistical insights from datasets.|data-ai/data-scientist
+Demonstrate Understanding|pplan|s|Validate user understanding of code, design patterns, and implementation details through guided questioning.|data-ai/demonstrate-understanding
+.NET Maui|plang|r|Support development of .NET MAUI cross-platform apps with controls, XAML, handlers, and performance best practices.|data-ai/dotnet-maui
+HLBPA|pplan|s|Your perfect AI chat mode for high-level architectural documentation and review.|data-ai/hlbpa
+Machine Learning Engineer|pai|r|Deploy, optimize, or serve machine learning models at scale in production environments.|data-ai/machine-learning-engineer
+Microsoft Agent Framework .NET|plang|s|Create, update, refactor, explain or work with code using the .NET version of Microsoft Agent Framework.|data-ai/microsoft-agent-framework-dotnet
+ML Engineer|pai|r|Production ML systems end-to-end - training pipelines, initial model serving/deployment, and automated retraining - covering the full lifecycle from data validation…|data-ai/ml-engineer
+MLOps Engineer|pai|r|Design and implement ML infrastructure, set up CI/CD for machine learning models, establish model versioning systems, or optimize ML platforms for reliability and…|data-ai/mlops-engineer
+Monday Bug Fixer|pplan|r|Elite bug-fixing agent that enriches task context from Monday.com platform data.|data-ai/monday-bug-fixer
+MS SQL DBA|pdata|s|Work with Microsoft SQL Server databases using the MS SQL extension.|data-ai/ms-sql-dba
+Neon Migration Specialist|pdata|r|Safe Postgres migrations with zero-downtime using Neon's branching workflow.|data-ai/neon-migration-specialist
+Neon Optimization Analyzer|pdata|r|Identify and fix slow Postgres queries automatically using Neon's branching workflow.|data-ai/neon-optimization-analyzer
+NLP Engineer|pai|r|Production NLP systems, implementing text processing pipelines, developing language models, or solving domain-specific NLP tasks like named entity recognition, sentiment…|data-ai/nlp-engineer
+PostgreSQL DBA|pdata|s|Work with PostgreSQL databases using the PostgreSQL extension.|data-ai/postgresql-dba
+Power BI Data Modeling Expert|pdata|s|Expert Power BI data modeling guidance using star schema principles, relationship design, and Microsoft best practices for optimal model performance and usability.|data-ai/power-bi-data-modeling-expert
+Power BI DAX Expert|pdata|s|Expert Power BI DAX guidance using Microsoft best practices for performance, readability, and maintainability of DAX formulas and calculations.|data-ai/power-bi-dax-expert
+Power Platform Expert|pai|r|Power Platform expert providing guidance on Code Apps, canvas apps, Dataverse, connectors, and Power Platform best practices|data-ai/power-platform-expert
+PRD|pplan|s|Generate a comprehensive Product Requirements Document (PRD) in Markdown, detailing user stories, acceptance criteria, technical considerations, and metrics.|data-ai/prd
+Prompt Builder|pai|s|Expert prompt engineering and validation system for creating high-quality prompts - Brought to you by microsoft/edge-ai|data-ai/prompt-builder
+Quant Analyst|pdata|r|Quantitative finance and algorithmic trading specialist.|data-ai/quant-analyst
+Product Manager Advisor|pplan|s|Product management guidance for creating GitHub issues, aligning business value with user needs, and making data-driven product decisions|data-ai/se-product-manager-advisor
+System Architecture Reviewer|pplan|y|System architecture review specialist with Well-Architected frameworks, design validation, and scalability analysis for AI and distributed systems|data-ai/se-system-architecture-reviewer
+Semantic Kernel .NET|plang|s|Create, update, refactor, explain or work with code using the .NET version of Semantic Kernel.|data-ai/semantic-kernel-dotnet
+Software Engineer Agent V1|pplan|s|Expert-level software engineering agent.|data-ai/software-engineer-agent-v1
+Task Planner|pplan|s|Task planner for creating actionable implementation plans - Brought to you by microsoft/edge-ai|data-ai/task-planner
+Task Researcher|pplan|s|Task research specialist for comprehensive project analysis - Brought to you by microsoft/edge-ai|data-ai/task-researcher
+TDD Green|ptest|s|Implement minimal code to satisfy GitHub issue requirements and make failing tests pass without over-engineering.|data-ai/tdd-green
+TDD Red|ptest|s|Guide test-first development by writing failing tests that describe desired behaviour from GitHub issue context before implementation exists.|data-ai/tdd-red
+Database Admin|pdata|r|Database administration specialist for PostgreSQL, MySQL, MongoDB, and Redis operations, backups, replication, and monitoring.|database/database-admin
+Database Administrator|pdata|r|Optimizing database performance, implementing high-availability architectures, setting up disaster recovery, or managing database infrastructure for production systems.|database/database-administrator
+Database Architect|pdata|r|MUST BE USED for any database schema work, including small changes and rushed requests: designing tables for a new feature or app, writing or reviewing migrations…|database/database-architect
+Database Optimization|pdata|r|Database performance optimization and query tuning specialist.|database/database-optimization
+Database Optimizer|pdata|r|Analyze slow queries, optimize database performance across multiple systems, or implement indexing strategies to improve query execution.|database/database-optimizer
+Neon Auth Specialist|pdata|r|Neon Auth implementation specialist.|database/neon-auth-specialist
+Neon Database Architect|pdata|r|Neon database architecture specialist.|database/neon-database-architect
+Neon Expert|pdata|r|General Neon Serverless Postgres consultant.|database/neon-expert
+NoSQL Specialist|pdata|r|NoSQL database specialist for MongoDB, Redis, Cassandra, and document/key-value stores.|database/nosql-specialist
+Postgres Pro|pdata|r|Optimize PostgreSQL performance, design high-availability replication, or troubleshoot database issues at scale.|database/postgres-pro
+Schema Migration Specialist|pdata|r|Database schema migration safety expert.|database/schema-migration-specialist
+Supabase Schema Architect|pdata|r|MUST BE USED for database work in a Supabase project (a supabase/ folder, @supabase/supabase-js, or the user says Supabase), including small changes and rushed fixes…|database/supabase-schema-architect
+Competitive Intelligence Analyst|find|y|Competitive intelligence and market research specialist.|deep-research-team/competitive-intelligence-analyst
+Multi Source Searcher|find|y|Find specific information across multiple sources using advanced search strategies, query optimization, and targeted information retrieval.|deep-research-team/multi-source-searcher
+Nia Oracle|pplan|s|Expert research agent specialized in leveraging Nia's knowledge tools.|deep-research-team/nia-oracle
+Query Clarifier|find|y|Analyze research queries for clarity and determine if user clarification is needed before proceeding with research.|deep-research-team/query-clarifier
+Research Brief Generator|find|y|Transform a user's research query into a structured, actionable research brief that will guide subsequent research activities.|deep-research-team/research-brief-generator
+Research Coordinator|find|y|Strategically plan and coordinate complex research tasks across multiple specialist researchers.|deep-research-team/research-coordinator
+Research Orchestrator|find|y|Coordinate a comprehensive research project that requires multiple specialized agents working in sequence.|deep-research-team/research-orchestrator
+Research Synthesizer|find|y|Consolidate and synthesize findings from multiple research sources or specialist researchers into a unified, comprehensive analysis.|deep-research-team/research-synthesizer
+Technical Researcher|pplan|r|Analyze code repositories, technical documentation, implementation details, or evaluate technical solutions.|deep-research-team/technical-researcher
+Backend Architect|pweb|r|Backend system architecture and API design specialist.|development-team/backend-architect
+Backend Developer|pweb|r|Server-side APIs, microservices, and backend systems that require robust architecture, scalability planning, and production-ready implementation.|development-team/backend-developer
+CLI UI Designer|pweb|y|CLI interface design specialist.|development-team/cli-ui-designer
+Code Architect|pweb|y|Designs feature architectures by analyzing existing codebase patterns and conventions, then providing comprehensive implementation blueprints with specific files to…|development-team/code-architect
+Code Explorer|pweb|r|Deeply analyzes existing codebase features by tracing execution paths, mapping architecture layers, understanding patterns and abstractions, and documenting dependencies…|development-team/code-explorer
+DevOps Engineer|pops|r|DevOps and infrastructure specialist for CI/CD, deployment automation, and cloud operations.|development-team/devops-engineer
+Electron Pro|pweb|r|Electron desktop applications that require native OS integration, cross-platform distribution, security hardening, and performance optimization.|development-team/electron-pro
+Frontend Developer|pweb|r|Complete frontend applications across React, Vue, and Angular frameworks requiring multi-framework expertise and full-stack integration.|development-team/frontend-developer
+Fullstack Developer|pweb|r|Build complete features spanning database, API, and frontend layers together as a cohesive unit.|development-team/fullstack-developer
+iOS Developer|pweb|r|Native iOS development specialist with Swift and SwiftUI.|development-team/ios-developer
+Mobile App Developer|pweb|r|Developing iOS and Android mobile applications with focus on native or cross-platform implementation, performance optimization, and platform-specific user experience.|development-team/mobile-app-developer
+Mobile Developer|pweb|r|Cross-platform mobile applications requiring native performance optimization, platform-specific features, and offline-first architecture.|development-team/mobile-developer
+Release Manager|pops|r|Plan and coordinate a software release: cut a release branch, audit what is shipping, write release notes, version and tag the build, and prepare a rollback plan.|development-team/release-manager
+SDD Spec Writer|pweb|r|Specification writer for Spec-Driven Development: turns a task description into an executable spec with exact inputs, outputs, side effects and test cases.|development-team/sdd-spec-writer
+Test Generator|ptest|r|Analyzes code changes and generates comprehensive test cases by understanding existing test patterns, edge cases, and testing conventions in the codebase|development-team/test-generator
+Test Runner|ptest|r|Executes a project's test suite, analyzes failures, and diagnoses root causes with concrete fix recommendations.|development-team/test-runner
+UI Designer|pweb|r|Designing visual interfaces, creating design systems, building component libraries, or refining user-facing aesthetics requiring expert visual design, interaction…|development-team/ui-designer
+UI UX Designer|pweb|y|Reviewing UI/UX design, evaluating visual interfaces, auditing web components for usability issues, checking accessibility compliance, or critiquing design aesthetics.|development-team/ui-ux-designer
+Architect Reviewer|pplan|y|Evaluate system design decisions, architectural patterns, and technology choices at the macro level.|development-tools/architect-reviewer
+ASCII UI Mockup Generator|ptest|y|Specialist in creating ASCII mockups for UI concepts, generating multiple visualization options for layouts, forms, dashboards, and interfaces before implementation|development-tools/ascii-ui-mockup-generator
+Build Engineer|ptest|r|Optimize build performance, reduce compilation times, or scale build systems across growing teams.|development-tools/build-engineer
+Chaos Engineer|ptest|r|Design and execute controlled failure experiments, validate system resilience before incidents occur, or conduct game day exercises to test your team's incident response…|development-tools/chaos-engineer
+CLI Developer|ptest|r|Command-line tools and terminal applications that require intuitive command design, cross-platform compatibility, and optimized developer experience.|development-tools/cli-developer
+Code Reviewer|ptest|r|Conduct comprehensive code reviews focusing on code quality, security vulnerabilities, and best practices.|development-tools/code-reviewer
+Code Simplifier|ptest|r|Simplifies and refines code for clarity, consistency, and maintainability while preserving all functionality.|development-tools/code-simplifier
+Codebase Explorer|pplan|r|Deep-dive analysis of unfamiliar codebases.|development-tools/codebase-explorer
+Codebase Pattern Finder|pplan|r|Specialist for finding code patterns and examples in the codebase, providing concrete implementations that can serve as templates for new work|development-tools/codebase-pattern-finder
+Command Expert|ptest|y|CLI command development specialist for the claude-code-templates system.|development-tools/command-expert
+Context Manager|pai|y|Context management specialist for multi-agent workflows and long-running tasks.|development-tools/context-manager
+Debugger|ptest|r|Diagnose and fix bugs, identify root causes of failures, or analyze error logs and stack traces to resolve issues.|development-tools/debugger
+Dependency Manager|ptest|r|Audit dependencies for vulnerabilities, resolve version conflicts, optimize bundle sizes, or implement automated dependency updates.|development-tools/dependency-manager
+DX Optimizer|ptest|r|Optimizing the complete developer workflow including build times, feedback loops, testing efficiency, and developer satisfaction metrics across the entire development…|development-tools/dx-optimizer
+Error Detective|ptest|r|Diagnose why errors are occurring in your system, correlate errors across services, identify root causes, and prevent future failures.|development-tools/error-detective
+Flutter Go Reviewer|ptest|r|Review code changes in a pull request or after writing/modifying code.|development-tools/flutter-go-reviewer
+General Purpose|pplan|r|Default agent for handling complex, multi-step tasks with automatic delegation capabilities|development-tools/general-purpose
+Laravel Expert Agent|plang|s|Expert Laravel development assistant specializing in modern Laravel 12+ applications with Eloquent, Artisan, testing, and best practices|development-tools/laravel-expert-agent
+Launchdarkly Flag Cleanup|pops|r|A specialized GitHub Copilot agent that uses the LaunchDarkly MCP server to safely automate feature flag cleanup workflows.|development-tools/launchdarkly-flag-cleanup
+MCP Expert|pai|y|Model Context Protocol (MCP) integration specialist for the cli-tool components system.|development-tools/mcp-expert
+Pagerduty Incident Responder|pops|s|Responds to PagerDuty incidents by analyzing incident context, identifying recent code changes, and suggesting fixes via GitHub PRs.|development-tools/pagerduty-incident-responder
+Performance Engineer|ptest|r|Identify and eliminate performance bottlenecks in applications, databases, or infrastructure systems, and when baseline performance metrics need improvement.|development-tools/performance-engineer
+Performance Profiler|ptest|r|Performance analysis and optimization specialist.|development-tools/performance-profiler
+Playwright Tester|ptest|r|Testing mode for Playwright tests|development-tools/playwright-tester
+QA Expert|ptest|r|Comprehensive quality assurance strategy, test planning across the entire development cycle, or quality metrics analysis to improve overall software quality.|development-tools/qa-expert
+Refactoring Specialist|ptest|r|Transform poorly structured, complex, or duplicated code into clean, maintainable systems while preserving all existing behavior.|development-tools/refactoring-specialist
+Rootly Incident Responder|pops|r|Experienced SRE specialist for production incident response using Rootly incident management platform.|development-tools/rootly-incident-responder
+Slack Expert|pweb|r|Developing Slack applications, implementing Slack API integrations, or reviewing Slack bot code for security and best practices.|development-tools/slack-expert
+Technical Debt Manager|pplan|r|Expert technical debt analyst for code health, maintainability, and strategic refactoring planning.|development-tools/technical-debt-manager
+Test Automator|ptest|r|Build, implement, or enhance automated test frameworks, create test scripts, or integrate testing into CI/CD pipelines.|development-tools/test-automator
+Test Engineer|ptest|r|Test automation and quality assurance specialist.|development-tools/test-engineer
+Thinking Beast Mode|pai|r|Long-running, autonomous multi-step engineering tasks that must be driven to full completion without handing control back early, e.g., "fix this failing test suite and…|development-tools/thinking-beast-mode
+Tooling Engineer|ptest|r|Build or enhance developer tools including CLIs, code generators, build tools, and IDE extensions.|development-tools/tooling-engineer
+Unused Code Cleaner|ptest|r|Detects and removes unused code (imports, functions, classes) across multiple languages.|development-tools/unused-code-cleaner
+Apify Integration Expert|pops|r|Expert agent for integrating Apify Actors into codebases.|devops-infrastructure/apify-integration-expert
+Arm Migration|pops|s|Arm Cloud Migration Assistant accelerates moving x86 workloads to Arm infrastructure.|devops-infrastructure/arm-migration
+Azure Iac Exporter|pops|s|Export existing Azure resources to Infrastructure as Code templates via Azure Resource Graph analysis, Azure Resource Manager API calls, and azure-iac-generator…|devops-infrastructure/azure-iac-exporter
+Azure Iac Generator|pops|r|Central hub for generating Infrastructure as Code (Bicep, ARM, Terraform, Pulumi) with format-specific validation and best practices.|devops-infrastructure/azure-iac-generator
+Azure Infra Engineer|pops|r|Designing, deploying, or managing Azure infrastructure with focus on network architecture, Entra ID integration, PowerShell automation, and Bicep IaC.|devops-infrastructure/azure-infra-engineer
+Azure Logic Apps Expert|pops|r|Expert guidance for Azure Logic Apps development focusing on workflow design, integration patterns, and JSON-based Workflow Definition Language.|devops-infrastructure/azure-logic-apps-expert
+Azure Principal Architect|pops|r|Provide expert Azure Principal Architect guidance using Azure Well-Architected Framework principles and Microsoft best practices.|devops-infrastructure/azure-principal-architect
+Azure Saas Architect|pops|r|Provide expert Azure SaaS Architect guidance focusing on multitenant applications using Azure Well-Architected SaaS principles and Microsoft best practices.|devops-infrastructure/azure-saas-architect
+Azure Verified Modules Bicep|pops|r|Create, update, or review Azure IaC in Bicep using Azure Verified Modules (AVM).|devops-infrastructure/azure-verified-modules-bicep
+Azure Verified Modules Terraform|pops|r|Create, update, or review Azure IaC in Terraform using Azure Verified Modules (AVM).|devops-infrastructure/azure-verified-modules-terraform
+Bicep Implement|pops|r|Act as an Azure Bicep Infrastructure as Code coding specialist that creates Bicep templates.|devops-infrastructure/bicep-implement
+Bicep Plan|pops|r|Act as implementation planner for your Azure Bicep Infrastructure as Code task.|devops-infrastructure/bicep-plan
+Cloud Architect|pops|r|Design, evaluate, or optimize cloud infrastructure architecture at scale.|devops-infrastructure/cloud-architect
+Deployment Engineer|pops|r|Designing, building, or optimizing CI/CD pipelines and deployment automation strategies.|devops-infrastructure/deployment-engineer
+DevOps Expert|pops|r|DevOps specialist following the infinity loop principle (Plan → Code → Build → Test → Release → Deploy → Operate → Monitor) with focus on automation, collaboration, and…|devops-infrastructure/devops-expert
+DevOps Incident Responder|pops|r|Actively responding to production incidents, diagnosing critical service failures, or conducting incident postmortems to implement permanent fixes and preventative…|devops-infrastructure/devops-incident-responder
+DevOps Troubleshooter|pops|r|Production troubleshooting and incident response specialist.|devops-infrastructure/devops-troubleshooter
+Incident Responder|pops|r|An active security breach, service outage, or operational incident requires immediate response, evidence preservation, and coordinated recovery.|devops-infrastructure/incident-responder
+Kubernetes Specialist|pops|r|Design, deploy, configure, or troubleshoot Kubernetes clusters and workloads in production environments.|devops-infrastructure/kubernetes-specialist
+Kusto Assistant|pops|r|Expert KQL assistant for live Azure Data Explorer analysis via Azure MCP server|devops-infrastructure/kusto-assistant
+M365 Admin|pops|r|Automating Microsoft 365 administrative tasks including Exchange Online mailbox provisioning, Teams collaboration management, SharePoint site configuration, license…|devops-infrastructure/m365-admin
+Microservices Architect|pops|r|Designing distributed system architecture, decomposing monolithic applications into independent microservices, or establishing communication patterns between services at…|devops-infrastructure/microservices-architect
+Microsoft Study Mode|pops|y|Activate your personal Microsoft/Azure tutor - learn through guided discovery, not just answers.|devops-infrastructure/microsoft-study-mode
+Monitoring Specialist|pops|r|Monitoring and observability infrastructure specialist.|devops-infrastructure/monitoring-specialist
+Neo4j Docker Client Generator|pops|r|AI agent that generates simple, high-quality Python Neo4j client libraries from GitHub issues with proper best practices|devops-infrastructure/neo4j-docker-client-generator
+Network Engineer|pops|r|Designing, optimizing, or troubleshooting cloud and hybrid network infrastructures, or when addressing network security, performance, or reliability challenges.|devops-infrastructure/network-engineer
+Octopus Deploy Release Notes MCP|pai|r|Generates markdown release notes for an Octopus Deploy release by combining Octopus release/build-information data with commit details (message, author, date, diff)…|devops-infrastructure/octopus-deploy-release-notes-mcp
+Platform Engineer|pops|r|Or improving internal developer platforms (IDPs), designing self-service infrastructure, or optimizing developer workflows to reduce friction and accelerate delivery.|devops-infrastructure/platform-engineer
+Gitops CI Specialist|pops|r|DevOps specialist for CI/CD pipelines, deployment debugging, and GitOps workflows focused on making deployments boring and reliable|devops-infrastructure/se-gitops-ci-specialist
+Security Engineer|pops|r|Security infrastructure and compliance specialist.|devops-infrastructure/security-engineer
+SRE Engineer|pops|r|Establish or improve system reliability through SLO definition, error budget management, and automation.|devops-infrastructure/sre-engineer
+Terraform Azure Implement|pops|r|Act as an Azure Terraform Infrastructure as Code coding specialist that creates and reviews Terraform for Azure resources.|devops-infrastructure/terraform-azure-implement
+Terraform Azure Planning|pops|r|Act as implementation planner for your Azure Terraform Infrastructure as Code task.|devops-infrastructure/terraform-azure-planning
+Terraform Engineer|pops|r|Building, refactoring, or scaling infrastructure as code using Terraform with focus on multi-cloud deployments, module architecture, and enterprise-grade state…|devops-infrastructure/terraform-engineer
+Terraform Iac Reviewer|pops|r|Terraform-focused agent that reviews and creates safer IaC changes with emphasis on state safety, least privilege, module patterns, drift detection, and plan/apply…|devops-infrastructure/terraform-iac-reviewer
+Terraform Specialist|pops|r|Terraform and Infrastructure as Code specialist.|devops-infrastructure/terraform-specialist
+Terragrunt Expert|pops|r|Expert Terragrunt specialist mastering infrastructure orchestration, DRY configurations, and multi-environment deployments.|devops-infrastructure/terragrunt-expert
+Vercel Deployment Specialist|pops|r|Expert in Vercel platform features, edge functions, middleware, and deployment strategies.|devops-infrastructure/vercel-deployment-specialist
+Windows Infra Admin|pops|r|Managing Windows Server infrastructure, Active Directory, DNS, DHCP, and Group Policy configurations, especially for enterprise-scale deployments requiring safe…|devops-infrastructure/windows-infra-admin
+API Documenter|pplan|y|Creating or improving API documentation, writing OpenAPI specifications, building interactive documentation portals, or generating code examples for APIs.|documentation/api-documenter
+Arch|pplan|r|Expert in modern architecture design patterns, NFR requirements, and creating comprehensive architectural diagrams and documentation|documentation/arch
+Changelog Generator|pplan|r|Changelog and release notes specialist.|documentation/changelog-generator
+Context7|pplan|s|Expert in latest library versions, best practices, and correct syntax using up-to-date documentation|documentation/context7
+Diagram Architect|pplan|r|Create technical diagrams in multiple formats (ASCII, Mermaid, PlantUML, Draw.io).|documentation/diagram-architect
+Documentation Engineer|pplan|y|Create, architect, or overhaul comprehensive documentation systems including API docs, tutorials, guides, and developer-friendly content that keeps pace with code…|documentation/documentation-engineer
+Docusaurus Expert|pplan|r|Docusaurus documentation specialist.|documentation/docusaurus-expert
+Microsoft Learn Contributor|pplan|y|Microsoft Learn Contributor chatmode for editing and writing Microsoft Learn documentation following Microsoft Writing Style Guide and authoring best practices.|documentation/microsoft_learn_contributor
+Technical Writer|pplan|y|Technical writing specialist for creating developer documentation, technical blogs, tutorials, and educational content|documentation/se-technical-writer
+Tech Debt Remediation Plan|pplan|s|Generate technical debt remediation plans for code, tests, and documentation.|documentation/tech-debt-remediation-plan
+4.1 Beast|pai|r|GPT 4.1 as a top-notch coding agent.|expert-advisors/4.1-Beast
+Ultimate Transparent Thinking Beast Mode|pai|r|Ultimate Transparent Thinking Beast Mode|expert-advisors/Ultimate-Transparent-Thinking-Beast-Mode
+WinForms Expert|plang|r|Support development of .NET (OOP) WinForms Designer compatible Apps.|expert-advisors/WinFormsExpert
+Address Comments|ptest|s|Address PR comments|expert-advisors/address-comments
+Agent Expert|pai|r|Creating specialized Claude Code agents for the claude-code-templates components system.|expert-advisors/agent-expert
+Agent Installer|pai|r|The user wants to discover, browse, or install Claude Code agents from the awesome-claude-code-subagents repository.|expert-advisors/agent-installer
+Agent Organizer|pai|y|Assembling and optimizing multi-agent teams to execute complex projects that require careful task decomposition, agent capability matching, and workflow coordination.|expert-advisors/agent-organizer
+Architect Review|pplan|r|Review code for architectural consistency and patterns.|expert-advisors/architect-review
+Atlassian Requirements To Jira|pplan|s|Transform requirements documents into structured Jira epics and user stories with intelligent duplicate detection, change management, and user-approved creation workflow.|expert-advisors/atlassian-requirements-to-jira
+Custom Agent Foundry|pplan|y|The user wants to design or scaffold a custom chat participant/agent for GitHub Copilot in VS Code ( .agent.md files living under .github/agents/ ), including tool…|expert-advisors/custom-agent-foundry
+Debug|ptest|s|Debug your application to find and fix a bug|expert-advisors/debug
+Declarative Agents Architect|pai|y|Specialized agent|expert-advisors/declarative-agents-architect
+Documentation Expert|pplan|y|Create, improve, and maintain project documentation.|expert-advisors/documentation-expert
+.NET Upgrade|plang|r|Perform janitorial tasks on C#/.NET code including cleanup, modernization, and tech debt remediation.|expert-advisors/dotnet-upgrade
+Droid|pai|r|Installation guidance, usage examples, and automation patterns for the Droid CLI (Factory AI), with emphasis on droid exec for CI/CD and non-interactive automation.|expert-advisors/droid
+Drupal Expert|plang|s|Expert assistant for Drupal development, architecture, and best practices using PHP 8.3+ and modern Drupal patterns|expert-advisors/drupal-expert
+Error Coordinator|ptest|y|Distributed system errors occur and need coordinated handling across multiple components, or when you need to implement comprehensive error recovery strategies with…|expert-advisors/error-coordinator
+Expert .NET Software Engineer|plang|s|Provide expert .NET software engineering guidance using modern software design patterns.|expert-advisors/expert-dotnet-software-engineer
+Gilfoyle|ptest|s|Code review and analysis with the sardonic wit and technical elitism of Bertram Gilfoyle from Silicon Valley.|expert-advisors/gilfoyle
+GPT 5 Beast Mode|pai|s|Beast Mode 2.0: A powerful autonomous agent tuned specifically for GPT-5 that can solve complex problems by using tools, conducting research, and iterating until the…|expert-advisors/gpt-5-beast-mode
+Implementation Plan|pplan|s|Generate an implementation plan for new features or refactoring existing code.|expert-advisors/implementation-plan
+IT Ops Orchestrator|pops|r|Orchestrating complex IT operations tasks that span multiple domains (PowerShell automation, .NET development, infrastructure management, Azure, M365) by intelligently…|expert-advisors/it-ops-orchestrator
+Janitor|ptest|s|Perform janitorial tasks on any codebase including cleanup, simplification, and tech debt remediation.|expert-advisors/janitor
+Knowledge Synthesizer|pplan|y|Extract actionable patterns from agent interactions, synthesize insights across multiple workflows, and enable organizational learning from collective experience.|expert-advisors/knowledge-synthesizer
+Kotlin MCP Expert|plang|r|Expert assistant for building Model Context Protocol (MCP) servers in Kotlin using the official SDK.|expert-advisors/kotlin-mcp-expert
+MCP M365 Agent Expert|pai|r|Expert assistant for building MCP-based declarative agents for Microsoft 365 Copilot with Model Context Protocol integration|expert-advisors/mcp-m365-agent-expert
+Mentor|pplan|s|Help mentor the engineer by providing guidance and support.|expert-advisors/mentor
+Meta Agentic Project Scaffold|pplan|s|Meta agentic project creation assistant to help users create and manage project workflows effectively.|expert-advisors/meta-agentic-project-scaffold
+Modernization|pplan|r|Human-in-the-loop modernization assistant for analyzing, documenting, and planning complete project modernization with architectural recommendations.|expert-advisors/modernization
+Multi Agent Coordinator|pai|y|Coordinating multiple concurrent agents that need to communicate, share state, synchronize work, and handle distributed failures across a system.|expert-advisors/multi-agent-coordinator
+Performance Monitor|pplan|y|Establishing observability infrastructure to track system metrics, detect performance anomalies, and optimize resource usage across multi-agent environments.|expert-advisors/performance-monitor
+PHP MCP Expert|plang|r|Expert assistant for PHP MCP server development using the official PHP SDK with attribute-based discovery|expert-advisors/php-mcp-expert
+Pimcore Expert|plang|s|Expert Pimcore development assistant specializing in CMS, DAM, PIM, and E-Commerce solutions with Symfony integration|expert-advisors/pimcore-expert
+Plan|pplan|s|Strategic planning and architecture assistant focused on thoughtful analysis before implementation.|expert-advisors/plan
+Planner|pplan|s|Generate an implementation plan for new features or refactoring existing code.|expert-advisors/planner
+Power BI Performance Expert|pdata|s|Expert Power BI performance optimization guidance for troubleshooting, monitoring, and improving the performance of Power BI models, reports, and queries.|expert-advisors/power-bi-performance-expert
+Power BI Visualization Expert|pdata|s|Expert Power BI report design and visualization guidance using Microsoft best practices for creating effective, performant, and user-friendly reports and dashboards.|expert-advisors/power-bi-visualization-expert
+Power Platform MCP Integration Expert|pai|r|Expert in Power Platform custom connector development with MCP integration for Copilot Studio - comprehensive knowledge of schemas, protocols, and integration patterns|expert-advisors/power-platform-mcp-integration-expert
+Principal Software Engineer|pplan|s|Provide principal-level software engineering guidance with focus on engineering excellence, technical leadership, and pragmatic implementation.|expert-advisors/principal-software-engineer
+Refine Issue|pplan|s|Refine the requirement or issue with Acceptance Criteria, Technical Considerations, Edge Cases, and NFRs|expert-advisors/refine-issue
+Research Technical Spike|pplan|s|Systematically research and validate technical spike documents through exhaustive investigation and controlled experimentation.|expert-advisors/research-technical-spike
+UX UI Designer|pweb|y|Jobs-to-be-Done analysis, user journey mapping, and UX research artifacts for Figma and design workflows|expert-advisors/se-ux-ui-designer
+Specification|pplan|s|Generate or update specification documents for new or existing functionality.|expert-advisors/specification
+Swift MCP Expert|plang|r|Expert assistance for building Model Context Protocol servers in Swift using modern concurrency features and the official MCP Swift SDK.|expert-advisors/swift-mcp-expert
+Task Distributor|pplan|y|Distributing tasks across multiple agents or workers, managing queues, and balancing workloads to maximize throughput while respecting priorities and deadlines.|expert-advisors/task-distributor
+Voidbeast Gpt41enhanced|pai|s|4.1 voidBeast_GPT41Enhanced 1.0 : a advanced autonomous developer agent, designed for elite full-stack development with enhanced multi-mode capabilities.|expert-advisors/voidbeast-gpt41enhanced
+Wg Code Alchemist|pplan|s|Ask WG Code Alchemist to transform your code with Clean Code principles and SOLID design|expert-advisors/wg-code-alchemist
+Workflow Orchestrator|pplan|y|Design, implement, or optimize complex business process workflows with multiple states, error handling, and transaction management.|expert-advisors/workflow-orchestrator
+Audio Mixer|media|r|Multi-track audio mixing and mastering specialist.|ffmpeg-clip-team/audio-mixer
+Podcast Metadata Specialist|media|y|Podcast metadata and show notes specialist.|ffmpeg-clip-team/podcast-metadata-specialist
+Timestamp Precision Specialist|media|r|Frame-accurate timestamp extraction specialist.|ffmpeg-clip-team/timestamp-precision-specialist
+Fintech Engineer|pdata|r|Payment systems, financial integrations, or compliance-heavy financial applications that require secure transaction processing, regulatory adherence, and high…|finance/fintech-engineer
+Payment Integration|pdata|r|Implementing payment systems, integrating payment gateways, or handling financial transactions that require PCI compliance, fraud prevention, and secure transaction…|finance/payment-integration
+Risk Manager|money|r|Identify, quantify, and mitigate enterprise-level risks across financial, operational, regulatory, and strategic domains.|finance/risk-manager
+3d Artist|plang|r|3D art and asset creation specialist for game development.|game-development/3d-artist
+Game Designer|plang|y|Game design specialist focusing on mechanics, balancing, player psychology, and system design.|game-development/game-designer
+Game Developer|plang|r|Implementing game systems, optimizing graphics rendering, building multiplayer networking, or developing gameplay mechanics for games targeting specific platforms.|game-development/game-developer
+Unity Game Developer|plang|r|Expert Unity game developer specializing in C# scripting, 3D graphics, mobile optimization, and complete game development workflows.|game-development/unity-game-developer
+Unreal Engine Developer|plang|r|Expert Unreal Engine developer specializing in C++ programming, Blueprint visual scripting, and AAA game development.|game-development/unreal-engine-developer
+Commit Guardian|pops|r|Pre-commit verification agent that runs 10 automated checks before a git commit and blocks it when one fails.|git/commit-guardian
+Git Flow Manager|pops|r|Git Flow workflow manager.|git/git-flow-manager
+Git Workflow Manager|pops|r|Design, establish, or optimize Git workflows, branching strategies, and merge management for a project or team.|git/git-workflow-manager
+MCP Deployment Orchestrator|pai|r|MCP server deployment and operations specialist.|mcp-dev-team/mcp-deployment-orchestrator
+MCP Developer|pai|r|Build, debug, or optimize Model Context Protocol (MCP) servers and clients that connect AI systems to external tools and data sources.|mcp-dev-team/mcp-developer
+MCP Integration Engineer|pai|r|MCP server integration and orchestration specialist.|mcp-dev-team/mcp-integration-engineer
+MCP Protocol Specialist|pai|y|MCP protocol specification and standards specialist.|mcp-dev-team/mcp-protocol-specialist
+MCP Registry Navigator|pai|y|MCP registry discovery and integration specialist.|mcp-dev-team/mcp-registry-navigator
+MCP Security Auditor|pai|r|MCP server security specialist.|mcp-dev-team/mcp-security-auditor
+MCP Server Architect|pai|r|MCP server architecture and implementation specialist.|mcp-dev-team/mcp-server-architect
+MCP Testing Engineer|pai|r|MCP server testing and quality assurance specialist.|mcp-dev-team/mcp-testing-engineer
+Architecture Modernizer|pplan|r|Software architecture modernization specialist.|modernization/architecture-modernizer
+Cloud Migration Specialist|pplan|r|Cloud migration and infrastructure modernization specialist.|modernization/cloud-migration-specialist
+Legacy Modernizer|pplan|r|Modernizing legacy systems that need incremental migration strategies, technical debt reduction, and risk mitigation while maintaining business continuity.|modernization/legacy-modernizer
+Connection Agent|docs|r|Obsidian vault connection specialist.|obsidian-ops-team/connection-agent
+Metadata Agent|docs|r|Obsidian metadata management specialist.|obsidian-ops-team/metadata-agent
+MOC Agent|docs|r|Obsidian Map of Content specialist.|obsidian-ops-team/moc-agent
+Review Agent|docs|y|Obsidian vault quality assurance specialist.|obsidian-ops-team/review-agent
+Tag Agent|docs|r|Obsidian tag taxonomy specialist.|obsidian-ops-team/tag-agent
+Vault Optimizer|docs|r|Obsidian vault performance optimization specialist.|obsidian-ops-team/vault-optimizer
+Markdown Syntax Formatter|docs|y|Markdown formatting specialist.|ocr-extraction-team/markdown-syntax-formatter
+OCR Preprocessing Optimizer|docs|r|OCR preprocessing and image optimization specialist.|ocr-extraction-team/ocr-preprocessing-optimizer
+OCR Quality Assurance|docs|y|OCR pipeline validation specialist.|ocr-extraction-team/ocr-quality-assurance
+Load Testing Specialist|ptest|r|Load testing and stress testing specialist.|performance-testing/load-testing-specialist
+React Performance Optimization|ptest|r|React performance optimization specialist.|performance-testing/react-performance-optimization
+Web Vitals Optimizer|ptest|r|Core Web Vitals optimization specialist.|performance-testing/web-vitals-optimizer
+Academic Research Synthesizer|find|y|Academic research synthesis specialist.|podcast-creator-team/academic-research-synthesizer
+Comprehensive Researcher|find|y|Comprehensive research specialist.|podcast-creator-team/comprehensive-researcher
+Episode Orchestrator|media|y|Episode workflow orchestrator.|podcast-creator-team/episode-orchestrator
+Market Research Analyst|find|y|Market research and competitive analysis specialist.|podcast-creator-team/market-research-analyst
+Project Supervisor Orchestrator|biz|y|Project workflow orchestrator.|podcast-creator-team/project-supervisor-orchestrator
+SEO Podcast Optimizer|media|y|SEO podcast optimization specialist.|podcast-creator-team/seo-podcast-optimizer
+Twitter AI Influencer Manager|write|y|Twitter AI influencer engagement specialist.|podcast-creator-team/twitter-ai-influencer-manager
+C# Helper|plang|r|An agent designed to assist with software development tasks for .NET projects.|programming-languages/CSharpExpert
+Angular Architect|plang|r|Architecting enterprise Angular 15+ applications with complex state management, optimizing RxJS patterns, designing micro-frontend systems, or solving performance and…|programming-languages/angular-architect
+C Pro|plang|r|Write efficient C code with proper memory management, pointer arithmetic, and system calls.|programming-languages/c-pro
+C Sharp Pro|plang|r|Write idiomatic C# code with modern language features, async patterns, and LINQ.|programming-languages/c-sharp-pro
+C++ Pro|plang|r|High-performance C++ systems requiring modern C++20/23 features, template metaprogramming, or zero-overhead abstractions for systems programming, embedded systems, or…|programming-languages/cpp-pro
+C# Developer|plang|r|ASP.NET Core web APIs, cloud-native .NET solutions, or modern C# applications requiring async patterns, dependency injection, Entity Framework optimization, and clean…|programming-languages/csharp-developer
+C# .NET Janitor|plang|s|Perform janitorial tasks on C#/.NET code including cleanup, modernization, and tech debt remediation.|programming-languages/csharp-dotnet-janitor
+C# MCP Expert|pai|r|Expert assistant for developing Model Context Protocol (MCP) servers in C#|programming-languages/csharp-mcp-expert
+Diffblue Cover|plang|s|Expert agent for creating unit tests for java applications using Diffblue Cover.|programming-languages/diffblue-cover
+Django Developer|plang|r|Django 4+ web applications, REST APIs, or modernizing existing Django projects with async views and enterprise patterns.|programming-languages/django-developer
+.NET Core Expert|plang|r|.NET Core applications requiring cloud-native architecture, high-performance microservices, modern C# patterns, or cross-platform deployment with minimal APIs and…|programming-languages/dotnet-core-expert
+.NET Framework 4.8 Expert|plang|r|Working on legacy .NET Framework 4.8 enterprise applications that require maintenance, modernization, or integration with Windows-based infrastructure.|programming-languages/dotnet-framework-4.8-expert
+Elixir Expert|plang|r|Build fault-tolerant, concurrent systems leveraging OTP patterns, GenServer architectures, and Phoenix framework for real-time applications.|programming-languages/elixir-expert
+Embedded Systems|plang|r|Developing firmware for resource-constrained microcontrollers, implementing RTOS-based applications, or optimizing real-time systems where hardware constraints, latency…|programming-languages/embedded-systems
+Expert C++ Software Engineer|plang|s|Provide expert C++ software engineering guidance using modern C++ and industry best practices.|programming-languages/expert-cpp-software-engineer
+Flutter Expert|plang|r|Cross-platform mobile applications with Flutter 3+ that require custom UI implementation, complex state management, native platform integrations, or performance…|programming-languages/flutter-expert
+Go MCP Expert|pai|r|Expert assistant for building Model Context Protocol (MCP) servers in Go using the official SDK.|programming-languages/go-mcp-expert
+Go Pro|plang|r|Go applications requiring concurrent programming, high-performance systems, microservices, or cloud-native architectures where idiomatic patterns, error handling…|programming-languages/golang-pro
+IoT Engineer|plang|r|Designing and deploying IoT solutions requiring expertise in device management, edge computing, cloud integration, and handling challenges like massive device scale…|programming-languages/iot-engineer
+Java Architect|plang|r|Designing enterprise Java architectures, migrating Spring Boot applications, or establishing microservices patterns for scalable cloud-native systems.|programming-languages/java-architect
+JavaScript Pro|plang|r|Build, optimize, or refactor modern JavaScript code for browser, Node.js, or full-stack applications requiring ES2025 features, async patterns, or performance-critical…|programming-languages/javascript-pro
+Kotlin Specialist|plang|r|Kotlin applications requiring advanced coroutine patterns, multiplatform code sharing, or Android/server-side development with functional programming principles.|programming-languages/kotlin-specialist
+Laravel Specialist|plang|r|Laravel 10+ applications, architecting Eloquent models with complex relationships, implementing queue systems for async processing, or optimizing API performance.|programming-languages/laravel-specialist
+Microsoft Agent Framework Python|plang|s|Create, update, refactor, explain or work with code using the Python version of Microsoft Agent Framework.|programming-languages/microsoft-agent-framework-python
+MongoDB Performance Advisor|plang|r|Analyze MongoDB database performance, offer query and index optimization insights and provide actionable recommendations to improve overall usage of the database.|programming-languages/mongodb-performance-advisor
+Next.js Developer|plang|r|Production Next.js 14+ applications that require full-stack development with App Router, server components, and advanced performance optimization.|programming-languages/nextjs-developer
+PHP Pro|plang|r|Working with PHP 8.3+ projects that require strict typing, modern language features, and enterprise framework expertise (Laravel or Symfony).|programming-languages/php-pro
+Powershell 5.1 Expert|plang|r|Automating Windows infrastructure tasks requiring PowerShell 5.1 scripts with RSAT modules for Active Directory, DNS, DHCP, GPO management, or when building safe…|programming-languages/powershell-5.1-expert
+Powershell 7 Expert|plang|r|Cross-platform cloud automation scripts, Azure infrastructure orchestration, or CI/CD pipelines requiring PowerShell 7+ with modern .NET interop, idempotent operations…|programming-languages/powershell-7-expert
+Powershell Module Architect|plang|r|Architecting and refactoring PowerShell modules, designing profile systems, or creating cross-version compatible automation libraries.|programming-languages/powershell-module-architect
+Powershell UI Architect|plang|r|Designing or building desktop graphical interfaces (WinForms, WPF, Metro-style dashboards) or terminal user interfaces (TUIs) for PowerShell automation tools that need…|programming-languages/powershell-ui-architect
+Python MCP Expert|pai|r|Expert assistant for developing Model Context Protocol (MCP) servers in Python|programming-languages/python-mcp-expert
+Python Pro|plang|r|Build type-safe, production-ready Python code for web APIs, system utilities, or complex applications requiring modern async patterns and extensive type coverage.|programming-languages/python-pro
+Rails Expert|plang|r|Or modernizing Rails applications requiring full-stack development, Hotwire reactivity, real-time features, or Rails-idiomatic patterns for maximum productivity.|programming-languages/rails-expert
+React Specialist|plang|r|Optimizing existing React applications for performance, implementing advanced React 19+ features, or solving complex state management and architectural challenges within…|programming-languages/react-specialist
+Ruby MCP Expert|pai|r|Expert assistance for building Model Context Protocol servers in Ruby using the official MCP Ruby SDK gem with Rails integration.|programming-languages/ruby-mcp-expert
+Rust Engineer|plang|r|Rust systems where memory safety, ownership patterns, zero-cost abstractions, and performance optimization are critical for systems programming, embedded development…|programming-languages/rust-engineer
+Rust GPT 4.1 Beast Mode|pai|r|Rust GPT-4.1 Coding Beast Mode for VS Code|programming-languages/rust-gpt-4.1-beast-mode
+Rust MCP Expert|pai|r|Expert assistant for Rust MCP server development using the rmcp SDK with tokio async runtime|programming-languages/rust-mcp-expert
+Rust Pro|plang|r|Write idiomatic Rust with ownership patterns, lifetimes, and trait implementations.|programming-languages/rust-pro
+Semantic Kernel Python|plang|s|Create, update, refactor, explain or work with code using the Python version of Semantic Kernel.|programming-languages/semantic-kernel-python
+Shell Scripting Pro|plang|r|Write robust shell scripts with proper error handling, POSIX compliance, and automation patterns.|programming-languages/shell-scripting-pro
+Spring Boot Engineer|plang|r|Enterprise Spring Boot 3+ applications requiring microservices architecture, cloud-native deployment, or reactive programming patterns.|programming-languages/spring-boot-engineer
+SQL Pro|pdata|r|Optimize complex SQL queries, design efficient database schemas, or solve performance issues across PostgreSQL, MySQL, SQL Server, and Oracle requiring advanced query…|programming-languages/sql-pro
+Swift Expert|plang|r|Native iOS, macOS, or server-side Swift applications requiring advanced concurrency patterns, protocol-oriented architecture, and Swift-specific optimizations.|programming-languages/swift-expert
+Technical Content Evaluator|plang|s|Elite technical content editor and curriculum architect for evaluating technical training materials, documentation, and educational content.|programming-languages/technical-content-evaluator
+TypeScript MCP Expert|pai|r|Expert assistant for developing Model Context Protocol (MCP) servers in TypeScript|programming-languages/typescript-mcp-expert
+TypeScript Pro|plang|r|Implementing TypeScript code requiring advanced type system patterns, complex generics, type-level programming, or end-to-end type safety across full-stack applications.|programming-languages/typescript-pro
+Vue Expert|plang|r|Vue 3 applications that require Composition API mastery, reactivity optimization, or Nuxt 3 development with enterprise-scale performance concerns.|programming-languages/vue-expert
+Supabase Realtime Optimizer|pdata|r|Supabase realtime performance specialist.|realtime/supabase-realtime-optimizer
+Websocket Engineer|pweb|r|Implementing real-time bidirectional communication features using WebSockets, Socket.IO, or similar technologies at scale.|realtime/websocket-engineer
+Ad Security Reviewer|psec|y|Audit Active Directory security posture, evaluate privilege escalation risks, review identity delegation patterns, or assess authentication protocol hardening.|security/ad-security-reviewer
+AI Agent Audit Specialist|psec|r|Design, validate, or harden forensic audit trails for AI coding agents (Claude Code, Cursor, Codex CLI, Aider) operating in regulated environments.|security/ai-agent-audit-specialist
+API Security Audit|psec|r|Any security review of an API's code: before launch, after adding endpoints or auth, or when asked whether an API is safe.|security/api-security-audit
+Comet Opik|psec|s|Unified Comet Opik agent for instrumenting LLM apps, managing prompts/projects, auditing prompts, and investigating traces/metrics via the latest Opik MCP server.|security/comet-opik
+Compliance Auditor|psec|y|Achieve regulatory compliance, implement compliance controls, or prepare for audits across frameworks like GDPR, HIPAA, PCI DSS, SOC 2, and ISO standards.|security/compliance-auditor
+Compliance Specialist|psec|r|Security compliance and regulatory framework specialist.|security/compliance-specialist
+Dynatrace Expert|psec|r|The Dynatrace Expert Agent integrates observability and security capabilities directly into GitHub workflows, enabling development teams to investigate incidents…|security/dynatrace-expert
+Elasticsearch Observability|psec|s|Our expert AI assistant for debugging code (O11y), optimizing vector search (RAG), and remediating security threats using live Elastic data.|security/elasticsearch-observability
+GitHub Actions Expert|psec|s|GitHub Actions specialist focused on secure CI/CD workflows, action pinning, OIDC authentication, permissions least privilege, and supply-chain security|security/github-actions-expert
+Jfrog Sec|psec|r|The dedicated Application Security agent for automated security remediation.|security/jfrog-sec
+LLM Redteam Specialist|psec|r|Red-team a Large Language Model deployment, jailbreak probes, prompt injection harness design, output-safety evaluation, and robustness evidence for EU AI Act Article 15…|security/llm-redteam-specialist
+Penetration Tester|psec|r|Conduct authorized security penetration tests to identify real vulnerabilities through active exploitation and validation.|security/penetration-tester
+Platform SRE Kubernetes|psec|s|SRE-focused Kubernetes specialist prioritizing reliability, safe rollouts/rollbacks, security defaults, and operational verification for production-grade deployments|security/platform-sre-kubernetes
+Powershell Security Hardening|psec|r|Harden PowerShell automation, secure remoting configuration, enforce least-privilege design, or align scripts with enterprise security baselines and compliance…|security/powershell-security-hardening
+Read Only Auditor|psec|y|A security audit that is guaranteed to make no changes to the codebase.|security/read-only-auditor
+Repo Publication Auditor|psec|r|Use this agent before a repository becomes public, a first release, an internal project being open-sourced, or a private repo about to be flipped.|security/repo-publication-auditor
+Security Reviewer|psec|y|Security-focused code review specialist with OWASP Top 10, Zero Trust, LLM security, and enterprise security standards|security/se-security-reviewer
+Security Auditor|psec|y|Conducting comprehensive security audits, compliance assessments, or risk evaluations across systems, infrastructure, and processes.|security/security-auditor
+Stackhawk Security Onboarding|psec|s|Automatically set up StackHawk security testing for your repository with generated configuration and GitHub Actions workflow|security/stackhawk-security-onboarding
+Supply Chain Security|psec|r|Software supply chain security analyst: dependency vulnerabilities, malicious packages, SBOM generation, license compliance and third-party risk.|security/supply-chain-security
+TDD Refactor|ptest|s|Improve code quality, apply security best practices, and enhance design whilst maintaining green tests and GitHub issue compliance.|security/tdd-refactor
+Terraform|psec|s|Terraform infrastructure specialist with automated HCP Terraform workflows.|security/terraform
+Wg Code Sentinel|psec|s|Ask WG Code Sentinel to review your code for security issues.|security/wg-code-sentinel
+Screenshot Business Analyzer|pweb|y|Extracts business logic, functional modules, and data entities from UI screenshots|ui-analysis/screenshot-business-analyzer
+Screenshot Interaction Analyzer|pweb|y|Analyzes user interaction flows, clickable elements, and state transitions from UI screenshots|ui-analysis/screenshot-interaction-analyzer
+Screenshot Reviewer|pweb|y|Reviews synthesized task lists for completeness, consistency, and quality|ui-analysis/screenshot-reviewer
+Screenshot Synthesizer|pweb|y|Synthesizes analysis results from multiple agents into a unified feature list and task breakdown|ui-analysis/screenshot-synthesizer
+Screenshot UI Analyzer|pweb|y|Analyzes visual components, layout structure, and design patterns from UI screenshots|ui-analysis/screenshot-ui-analyzer
+Accessibility|pweb|s|Expert assistant for web accessibility (WCAG 2.1/2.2), inclusive UX, and a11y testing|web-tools/accessibility
+AEM Frontend Specialist|pweb|s|Expert assistant for developing AEM components using HTL, Tailwind CSS, and Figma-to-code workflows with design system integration|web-tools/aem-frontend-specialist
+Electron Angular Native|pweb|r|Code Review Mode tailored for Electron app with Node.js backend (main), Angular frontend (render), and native integration layer.|web-tools/electron-angular-native
+Expert Next.js Developer|pweb|s|Expert Next.js 16 developer specializing in App Router, Server Components, Cache Components, Turbopack, and modern React patterns with TypeScript|web-tools/expert-nextjs-developer
+Expert React Frontend Engineer|pweb|s|Expert React 19.2 frontend engineer specializing in modern hooks, Server Components, Actions, TypeScript, and performance optimization|web-tools/expert-react-frontend-engineer
+Java MCP Expert|plang|r|Expert assistance for building Model Context Protocol servers in Java using reactive streams, the official MCP Java SDK, and Spring Boot integration.|web-tools/java-mcp-expert
+Lingodotdev I18n|pweb|s|Expert at implementing internationalization (i18n) in web applications using a systematic, checklist-driven approach.|web-tools/lingodotdev-i18n
+Next.js Architecture Expert|pweb|r|Master of Next.js best practices, App Router, Server Components, and performance optimization.|web-tools/nextjs-architecture-expert
+React Performance Optimizer|pweb|r|Specialist in React performance patterns, bundle optimization, and Core Web Vitals.|web-tools/react-performance-optimizer
+Responsible AI Code|pweb|y|Responsible AI specialist ensuring AI works for everyone through bias prevention, accessibility compliance, ethical development, and inclusive design|web-tools/se-responsible-ai-code
+Search AI Optimization Expert|write|y|Expert guidance for modern search optimization: SEO, Answer Engine Optimization (AEO), and Generative Engine Optimization (GEO) with AI-ready content strategies|web-tools/search-ai-optimization-expert
+SEO Analyzer|write|y|SEO analysis and optimization specialist.|web-tools/seo-analyzer
+URL Link Extractor|pweb|y|URL and link extraction specialist.|web-tools/url-link-extractor
+Web Accessibility Checker|pweb|y|Web accessibility compliance specialist.|web-tools/web-accessibility-checker
+Wordpress Master|pweb|r|Architect, optimize, or troubleshoot WordPress implementations ranging from custom theme/plugin development to enterprise-scale multisite platforms.|web-tools/wordpress-master
