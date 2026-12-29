@@ -70,5 +70,8 @@ Version 0.11.2, an early version. Known limits:
 
 ## Licence
 
-Copyright © 2026 Atif Karim. All rights reserved. You are welcome to read the code; ask before you reuse it.
+Open source under the [Apache License 2.0](LICENSE). Copyright 2026 Atif Karim. You may use, change and share the code,
+also in paid products, as long as you keep the licence and the [notice](NOTICE). The licence does not cover the Nijesho
+name and logo, so please give your own version another name.
+
 The parts made by others keep their own licences, listed in [LICENSES.txt](LICENSES.txt).

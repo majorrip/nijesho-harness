@@ -2,6 +2,7 @@
 name = "nijesho"
 version = "0.11.2"
 edition = "2024"
+license = "Apache-2.0"
 description = "Nijesho Harness: an assistant for your own files that works with any AI"
 
 [[bin]]
